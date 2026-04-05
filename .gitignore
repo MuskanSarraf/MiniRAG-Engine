@@ -1,0 +1,12 @@
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore the vector database (ChromaDB)
+data/vector_store/
+
+# Optional: Ignore raw PDFs if they are private or too large
+# data/pdfs/
